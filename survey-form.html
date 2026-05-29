@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <h1>Survey Form</h1>
+    <p>Let us know how we can improve freeCodeCamp</p>
+
+    <form action="#" method="post">
+        <label for="name">Name:
+            <input type="text" id="name" placeholder="Enter your name:">
+        </label>
+        <br>
+        <label for="email">Email
+            <input type="email" id="email" placeholder="Enter your Email:">
+        </label>
+        <br>
+        <label for="age">Age
+            <input type="number" id="age" placeholder="Enter your age:">
+        </label>
+        <br>
+
+        <label for="role">Which option best describe your current role?
+            <select name="role" id="role">
+                <option value=""disabled selected>Select an option</option>
+                <option value="student">Student</option>
+                <option value="full-time-stack-developer">Full time Stack Developer</option>
+                <option value="full-time-job">Full Time Job</option>
+                <option value="prefer-not-to-say">Prefer Not To Say</option>
+                <option value="other">Others</option>
+            </select>
+            <br></label>
+        <p>How likely is that you would recommend freeCodeCamp to a friend?</p>
+
+        <input type="radio" name="recommend" value ="Definitely">Definitely <br>
+        <input type="radio" name="recommend" value ="Maybe">Maybe <br>
+        <input type="radio" name="recommend" value ="Not Sure">Not Sure
+
+        <label for="like">What do you like most in FCC?
+            <select name="like" id="like">
+                <option value=""disabled selected>Select an option</option>
+                <option value="challenges">Challenges</option>
+                <option value="projects">Projects</option>
+                <option value="community">Community</option>
+                <option value="open-source">Open Source</option>
+            </select>
+        </label>
+        <p>Things that should be improved in the future (Check all that apply):</p>
+        <input type="checkbox" name="improve" value="front-end">Front-end Projects <br>
+        <input type="checkbox" name="improve" value="back-end">Back-End Projects <br>
+        <input type="checkbox" name="improve" value="Data-Visualization">Data-Visualization
+
+    </form>
+</body>
+</html>
